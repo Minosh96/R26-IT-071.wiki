@@ -107,25 +107,3 @@ python api/app.py
 
 Server starts at: http://localhost:5003
 
----
-
-## File Structure
-component3-engine-audio/
-├── preprocessing/
-│   ├── extract_features.py        # MFCC + YAMNet extraction
-│   ├── dataset_loader.py          # Builds training embeddings
-│   ├── generate_synthetic_faults.py # Fault injection
-│   └── augment_battery.py         # Battery class balancing
-├── models/
-│   ├── train_svm.py               # SVM training
-│   ├── train_mfcc_svm.py          # Comparison experiment
-│   ├── optimize_model.py          # Grid search optimization
-│   └── saved/                     # Trained model files
-├── inference/
-│   └── predict.py                 # Single file prediction
-├── api/
-│   └── app.py                     # Flask REST API
-└── data/
-├── raw/                       # Training audio by class
-├── test/                      # Held-out test set
-└── processed/                 # YAMNet embeddings
