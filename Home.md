@@ -20,10 +20,10 @@ The system combines four analysis components:
 
 | Component | Student | Description |
 |---|---|---|
-| Engine Audio Analysis | IT22294852 — Lokupathirage I.P | Classifies engine fault conditions using YAMNet + SVM |
-| Body Damage Detection | IT22204820 | Detects vehicle body damage from images |
-| VIN Verification | IT22204684 | Verifies vehicle identity from VIN plate |
-| Market Valuation | IT22641274 | Predicts fair market price using ML |
+| Engine Audio Analysis | IT22294852 - Lokupathirage I.P | Classifies engine fault conditions using YAMNet + SVM |
+| Body Damage Detection | IT22204820 - V.M.G De Mel| Detects vehicle body damage from images |
+| VIN Verification | IT22204684 - G.A.I.S. Godellawatte| Verifies vehicle identity from VIN plate |
+| Market Valuation | IT22641274 - Charuka A.L.D | Predicts fair market price using ML |
 
 ---
 
